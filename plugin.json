@@ -1,0 +1,25 @@
+{
+  "name": "casino_night",
+  "version": "1.0.0",
+  "description": "Casino Night - Display random text and images",
+  "author": "kas",
+  "enabled": true,
+
+  "boards": [
+    {
+      "id": "casino_night",
+      "class_name": "CasinoNightBoard",
+      "module": "board"
+    }
+  ],
+
+  "requirements": {
+    "app_version": ">=2025.12.01",
+    "python_dependencies": []
+  },
+
+  "preserve_files": [
+    "config.json",
+    "data/*"
+  ]
+}

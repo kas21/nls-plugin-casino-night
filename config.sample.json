@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "display_seconds": 5,
+  "text_color": "gold",
+  "mode": "image",
+  "gif_loops": 1,
+  "random_texts": [
+    "Casino Night!",
+    "Good Luck!",
+    "Place Your Bets!",
+    "Feeling Lucky?",
+    "Winner Winner!",
+    "Jackpot!"
+  ],
+  "image_directory": "assets",
+  "_comment": "Mode: 'text', 'image', or 'random'. Supports PNG, JPG, and animated GIF files. gif_loops: number of times to loop GIF animations (1 = play once)"
+}

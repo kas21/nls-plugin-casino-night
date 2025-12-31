@@ -1,0 +1,13 @@
+{
+  "_default": {
+    "position": [0, 0],
+    "align": "left-top"
+  },
+  "casino_night": {
+    "message": {
+      "position": ["50%", 28],
+      "align": "center-center",
+      "font": "large"
+    }
+  }
+}
